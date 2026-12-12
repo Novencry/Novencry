@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="180" src="https://cdn.discordapp.com/attachments/1542521319688507484/1579704750931181660/a_d560cffbc90b53d6741cad89015b0695.webp?ex=6b18ce32&is=6b177cb2&hm=0b074943c0e4116ab313edd821b1a83fce6dba9f9f4a2d395f77423a56367c9a&" style="border-radius: 50%; border: 3px solid #ffffffff; box-shadow: 0 0 20px rgba(0, 0, 0, 1);">
+  <img width="180" src="https://scontent.fmnl30-2.fna.fbcdn.net/v/t39.30808-1/886587312_3531086740395845_5312567583422684891_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s200x200&_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=e99d92&_nc_eui2=AeEQrK1oh0okTS9fIMKWxRSOVOJinSYwpN9U4mKdJjCk39ZSBP-disSX9jDXnSIgHcJosZVGpwNJ2KQFLZYQ3UdH&_nc_ohc=YaD0mserzaoQ7kNvwHH3VV6&_nc_oc=AdoN-A_mOlcARQXX3Sa5xW7kFfp1_N4hAcE5fG1dBV9-TaI2okmAq5aFUM0Tm-PhxUc&_nc_zt=24&_nc_ht=scontent.fmnl30-2.fna&_nc_gid=7vr885oCkmZoMvFPivMrJw&_nc_ss=7b3a8&oh=00_AQU4IMWqAbjMw5C8mhaqBJcvmhPknckMDYmz_KolMyxRUA&oe=6B237EE6" style="border-radius: 50%; border: 3px solid #ffffffff; box-shadow: 0 0 20px rgba(0, 0, 0, 1);">
 
   <h1>
     <img src="https://cdn.discordapp.com/emojis/1334401685069496434.webp?size=40&animated=true" width="30px"> 
